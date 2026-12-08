@@ -1,10 +1,6 @@
-### Morning chaps 🍷
-- 🔭 I’m currently working on some JavaScript and ESP32 projects.
-- 🌱 I’m currently teaching (and learning) advanced web development and Arduino.
-- 🖼 My website: https://cernetic.cc
-<div align="center">
-<a href="https://www.youtube.com/@JakaCernetic" style="color: #fff; text-decoration: none;" target="_blank"><img src="https://img.shields.io/badge/YouTube-red.svg?style=for-the-badge&logo=Youtube&logoColor=white">
-</div>
+### Morning lads 🍷
+- 🔭 I’m currently working on [IJPP Tracker](https://tracker.cernetic.cc)
+- 🖼 My website: [jaka.cernetic.cc](https://jaka.cernetic.cc)
   
 ---
 
@@ -32,7 +28,5 @@
 ### :fire: My Stats :
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=jakecernet&theme=tokyonight&border_radius=10&date_format=j%2Fn%5B%2FY%5D)](https://git.io/streak-stats)
-
-<!-- [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jakecernet&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats) -->
 
 </div>
